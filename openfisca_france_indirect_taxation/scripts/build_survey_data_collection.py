@@ -8,7 +8,7 @@ import os
 import sys
 
 from openfisca_france_indirect_taxation.location import openfisca_france_indirect_taxation_location
-from openfisca_survey_manager.scripts.build_collection import build_survey_collection
+from openfisca_data_manager.scripts.build_collection import build_survey_collection
 
 
 app_name = os.path.splitext(os.path.basename(__file__))[0]

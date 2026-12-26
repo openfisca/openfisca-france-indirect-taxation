@@ -8,8 +8,10 @@
 # To do : add information about vehicles
 
 
-from openfisca_survey_manager.survey_collections import SurveyCollection
-from openfisca_survey_manager.paths import default_config_files_directory as config_files_directory
+from openfisca_data_manager.core.dataset import SurveyCollection
+from openfisca_data_manager.config.paths import (
+    default_config_files_directory as config_files_directory,
+)
 
 
 def load_data_menages_bdf_emp(year_data):

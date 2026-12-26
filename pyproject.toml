@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "OpenFisca-France-Indirect-Taxation"
-version = "0.5.3"
+version = "0.6.0"
 description = "France specific indirect taxation model for OpenFisca -- a versatile microsimulation free software."
 readme = "README.md"
 license = {text = "GNU Affero General Public License v3"}
@@ -45,7 +45,8 @@ dev = [
     "ruff >= 0.2.0",
     "matplotlib >= 3.7.1, < 4.0",
     "nbconvert >= 7.2.10, < 8.0",
-    "OpenFisca-Survey-Manager",
+    "OpenFisca-Data-Manager >= 7.7, < 8",
+    "OpenFisca-Policy >= 7.2, < 8",
     "ruamel.yaml >= 0.17.21, < 0.18.0",
     "seaborn >= 0.12.2, < 0.13.0",
     "statsmodels >= 0.14.6, < 0.15.0",

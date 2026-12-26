@@ -15,7 +15,7 @@ from openfisca_france_indirect_taxation.yearly_variable import YearlyVariable  #
 from openfisca_france_indirect_taxation.entities import Individu, Menage  # noqa analysis:ignore
 
 try:
-    from openfisca_survey_manager.statshelpers import mark_weighted_percentiles, weighted_quantiles
+    from openfisca_policy.statshelpers import mark_weighted_percentiles, weighted_quantiles
 except ImportError:
     mark_weighted_percentiles, weighted_quantiles = None, None
 

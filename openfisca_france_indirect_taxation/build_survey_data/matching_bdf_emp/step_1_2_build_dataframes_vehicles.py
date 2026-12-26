@@ -6,8 +6,10 @@
 
 import pandas as pd
 import numpy as np
-from openfisca_survey_manager.survey_collections import SurveyCollection
-from openfisca_survey_manager.paths import default_config_files_directory as config_files_directory
+from openfisca_data_manager.core.dataset import SurveyCollection
+from openfisca_data_manager.config.paths import (
+    default_config_files_directory as config_files_directory,
+)
 
 from openfisca_france_indirect_taxation.build_survey_data.matching_bdf_emp.step_1_1_build_dataframes_menages import \
     load_data_menages_bdf_emp
