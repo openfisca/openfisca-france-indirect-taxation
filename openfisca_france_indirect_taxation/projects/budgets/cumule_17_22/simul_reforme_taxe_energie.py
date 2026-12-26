@@ -1,7 +1,7 @@
 import logging
 import numpy
 
-from openfisca_survey_manager.utils import asof
+from openfisca_policy.legislation_asof import asof
 
 from openfisca_france_indirect_taxation import FranceIndirectTaxationTaxBenefitSystem
 from openfisca_france_indirect_taxation.examples.utils_example import (

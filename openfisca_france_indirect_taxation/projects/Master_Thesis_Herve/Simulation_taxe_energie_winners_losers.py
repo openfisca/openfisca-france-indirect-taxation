@@ -2,7 +2,7 @@ import numpy
 import pandas as pd
 import os
 import ast
-from openfisca_survey_manager.utils import asof
+from openfisca_policy.legislation_asof import asof
 
 from openfisca_france_indirect_taxation import FranceIndirectTaxationTaxBenefitSystem
 from openfisca_france_indirect_taxation.examples.utils_example import (

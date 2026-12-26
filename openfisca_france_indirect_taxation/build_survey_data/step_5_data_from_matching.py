@@ -7,7 +7,9 @@ import platform
 import pandas
 import subprocess
 
-from openfisca_survey_manager.paths import default_config_files_directory as config_files_directory
+from openfisca_data_manager.config.paths import (
+    default_config_files_directory as config_files_directory,
+)
 
 from openfisca_france_indirect_taxation.utils import assets_directory
 from openfisca_france_indirect_taxation.build_survey_data.matching_bdf_enl.step_4_1_clean_data import prepare_bdf_enl_matching_data

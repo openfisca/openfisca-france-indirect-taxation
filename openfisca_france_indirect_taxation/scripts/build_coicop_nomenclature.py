@@ -6,7 +6,7 @@ import os
 import pandas as pd
 
 
-from openfisca_survey_manager.coicop import build_raw_coicop_nomenclature
+from openfisca_policy.coicop import build_raw_coicop_nomenclature
 from openfisca_france_indirect_taxation.utils import assets_directory
 
 log = logging.getLogger(__name__)

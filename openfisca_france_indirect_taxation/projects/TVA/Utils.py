@@ -5,7 +5,7 @@ import wquantiles
 
 from tqdm import tqdm
 from openfisca_france_indirect_taxation.variables.base import *
-from openfisca_survey_manager.statshelpers import mark_weighted_percentiles
+from openfisca_policy.statshelpers import mark_weighted_percentiles
 from openfisca_france_indirect_taxation.examples.utils_example import wavg
 
 output_path = "C:/Users/veve1/OneDrive/Documents/IPP/Budget 2026 TVA/Figures/"
